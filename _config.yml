@@ -13,23 +13,27 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Personal Website
-tagline: A template for a personal website
-email: firstname.lastname@e.email
-description: A template for a personal website, tailored for academics.
+title: La Sierra con Palestina
+tagline: ¡No al genocidio!
+email: lasierraconpalestina@proton.me
+description: Plataforma de vecinas y vecinos de la Sierra del Guadarrama para apoyar al pueblo palestino.
 author: Alex Hernandez-Garcia
-url: https://alexhernandezgarcia.github.io
+url: https://lasierraconpalestina.github.io
+logo: archivos/imagenes/logo/circle_whitebg.png
+favicon: archivos/imagenes/logo/favicon.png
+
+# Custom variables
+hero_image: /archivos/imagenes/banner/maldito_seas_estado_de_israel_gradient_green.png
+red_pali: "#ce1127ff"
+green_pali: "#007a3dff"
 
 # Reading Files
 include:
-  - _pages
+  - _paginas
 
 # Collections
 collections:
-  news:
-    output: true
-    permalink: /:collection/:path/
-  projects:
+  novedades:
     output: true
     permalink: /:collection/:path/
 
@@ -37,14 +41,9 @@ collections:
 defaults:
   - scope:
       path: ""
-      type: "news"
+      type: "pages"
     values:
-      layout: "page"
-  - scope:
-      path: ""
-      type: "projects"
-    values:
-      layout: "page"
+      layout: page
 
 # Build settings
 markdown: kramdown

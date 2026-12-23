@@ -1,0 +1,43 @@
+# https://fontawesome.com/
+- name: Facebook
+  link: https://www.facebook.com/profile.php?id=61555385470763
+  icon:
+    source: fa
+    name: fa-facebook
+    type: fab
+- name: Instagram
+  link: https://www.instagram.com/lasierraconpalestina/
+  icon:
+    source: fa
+    name: fa-instagram
+    type: fab
+- name: TikTok
+  link: https://www.tiktok.com/@lasierraconpalestina
+  icon:
+    source: fa
+    name: fa-tiktok
+    type: fab
+- name: Twitter
+  link: https://x.com/SConPalestina
+  icon:
+    source: fa
+    name: fa-twitter
+    type: fab
+- name: Email
+  link: mailto:lasierraconpalestina@proton.me
+  icon:
+    source: fa
+    name: fa-at
+    type: fas
+- name: Telegram
+  link: https://t.me/sierraconpalestina
+  icon:
+    source: fa
+    name: fa-telegram
+    type: fab
+- name: Whatsapp
+  link: https://www.whatsapp.com/channel/0029VaLWE61FnSzANoePHC2S
+  icon:
+    source: fa
+    name: fa-whatsapp
+    type: fab

@@ -1,14 +1,14 @@
 ---
 layout: page
-author: Alex Hernandez-Garcia
-title: My first post
+author: Autora del Artículo
+title: Primer artículo de muestra
 permalink: /my-first-post
 ---
 Cras porta nunc ac gravida pretium. Ut molestie dolor massa, vitae sodales nisi elementum at. Mauris quis dolor purus. Nulla facilisi. Proin ac lectus imperdiet augue ullamcorper fringilla quis eget lorem. Nunc tristique lorem ut nisl posuere, eu dictum risus elementum. Donec et tincidunt turpis, sit amet volutpat augue. Vestibulum egestas, metus id auctor luctus, eros lectus ullamcorper diam, sit amet pretium lorem ex sed nisi. Vivamus ipsum felis, dignissim vel nisl eu, tincidunt pulvinar ante. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Quisque quis faucibus risus, quis suscipit quam. Fusce felis enim, maximus ut sodales sed, eleifend sit amet felis. Integer in pulvinar mauris.
 
 Morbi vitae lorem et mauris feugiat consectetur eget in orci. Aliquam eget accumsan lectus. Nam vitae scelerisque diam, sed ullamcorper nisl. Cras fringilla aliquet massa, sit amet pulvinar arcu auctor ut. Sed at posuere lorem. Mauris non odio in nulla rutrum rutrum. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur libero lectus, aliquam quis facilisis sit amet, porta in nisi. Vestibulum ultricies urna non mi luctus volutpat. Sed odio turpis, interdum id consectetur ut, malesuada ac mi.
 
-{% include image.html url="/assets/images/blog/my-first-post/kolka.jpg" description="Kolka" size="50" %}
+{% include image.html url="/archivos/imagenes/blog/my-first-post/kolka.jpg" description="Kolka" size="50" %}
 
 Sed tristique, nibh sit amet commodo pulvinar, enim nulla lacinia justo, vitae ultricies sapien metus id diam. Fusce imperdiet pellentesque massa, nec lobortis felis euismod porta. Nulla scelerisque sem ac urna elementum, id hendrerit ipsum tincidunt. Proin ac nunc euismod, tempus odio eu, dapibus nunc. Etiam interdum, metus a faucibus suscipit, tortor neque vestibulum lorem, quis volutpat nisl arcu vitae massa. Phasellus eget justo erat. Ut tristique ligula nec ligula aliquet efficitur. Donec in sem non purus vehicula pellentesque a in purus. Nunc aliquet nec massa non commodo. Praesent lobortis arcu non nisi bibendum, at pharetra purus ultricies. Duis maximus, libero quis porttitor ultrices, mauris lacus elementum dolor, id convallis dui mauris in arcu. Integer suscipit lectus nulla, at feugiat diam tincidunt eget. Nulla facilisi. Vivamus ac urna aliquet, egestas risus eget, hendrerit lacus. Pellentesque ut diam sagittis, lacinia lacus in, congue massa. Aenean nec est luctus, efficitur erat vel, suscipit dui.
 
